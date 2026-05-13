@@ -1,0 +1,4 @@
+image_path,question,crop_label,status_label,cause_label,rationale
+images/example_corn.jpg,What condition is visible on this crop?,corn,diseased,northern_leaf_blight,Elongated lesions are visible across the leaf blade.
+images/example_cotton.jpg,What explains the observed crop symptoms?,cotton,insect_damage,bollworm,Irregular holes and feeding damage suggest insect activity.
+images/example_rice.jpg,Is this crop healthy?,rice,healthy,none,The leaf color and structure appear consistent with a healthy sample.

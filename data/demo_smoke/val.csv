@@ -1,0 +1,3 @@
+image_path,question,crop_label,status_label,cause_label,rationale
+images/val_000_corn_healthy.png,Is this crop healthy?,corn,healthy,none,The corn sample appears healthy with no clear visual signs of damage.
+images/val_001_corn_diseased.png,What condition is visible on this crop?,corn,diseased,northern_leaf_blight,Visible lesions and discoloration are consistent with northern_leaf_blight on corn.
